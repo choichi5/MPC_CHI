@@ -1,0 +1,20 @@
+# MATLAB
+*.asv
+*.m~
+*.autosave
+slprj/
+sccprj/
+codegen/
+*.slxc
+*.mex*
+*.mat
+
+# Simulink 캐시/백업
+*.slx.r*
+*.slx.autosave
+*.bak
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
