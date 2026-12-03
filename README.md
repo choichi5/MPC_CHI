@@ -2,7 +2,7 @@
 
 # MPC_CHI
 
-### 모델 예측 제어(MPC)를 밑바닥부터 구현하고, 부숴보고, 증명하기
+### 모델 예측 제어(MPC) 논문 리뷰 따라하기
 
 **논문 재현 프로젝트** · Model Predictive Multi-Objective Vehicular Adaptive Cruise Control
 
